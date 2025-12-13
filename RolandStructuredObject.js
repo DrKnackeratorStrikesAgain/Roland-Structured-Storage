@@ -295,6 +295,14 @@ export class RolandStructuredObject {
     }
 
     /**
+     * Check if the properties name is a group, not a block
+     * @returns {boolean} true if the properties name is a group, false if it is a block
+     */
+    isPropertiesAGroup() {
+        return ZenProperties.groups[this.propertiesName]!==undefined;
+    }
+
+    /**
      * Get the named properties (or all if propList undefined) only with information
      * for display/edit added to propList if there is one
      * @param {undefined|Map} propList
